@@ -1,6 +1,6 @@
 'use strict';
 
-const CACHE_NAME = 'barzel-workout-v7-2026-12-09';
+const CACHE_NAME = 'barzel-workout-v8-2026-12-10';
 const PRECACHE_ASSETS = [
   './',
   './index.html',

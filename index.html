@@ -157,9 +157,7 @@ h1,h2,h3,p,blockquote{margin:0}
 .verse-bar-body[hidden]{display:none}
 
 /* Redesigned Exercise list (Screen 1) */
-.ex-groups{display:grid;gap:10px}
-.ex-group{display:grid;gap:6px}
-.ex-group-head{font:650 10.5px/1.2 var(--mono);letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
+.ex-groups{display:grid;gap:8px}
 .ex-list{display:grid;gap:7px;position:relative}
 .ex-list.paired::before{content:"";position:absolute;left:24px;top:24px;bottom:24px;width:2px;background:#cbd6ce;z-index:0}
 .ex-item{position:relative;z-index:1;width:100%;display:flex;align-items:center;gap:11px;text-align:left;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 12px;min-height:56px}
@@ -515,6 +513,71 @@ h1,h2,h3,p,blockquote{margin:0}
 .update-dismiss{min-height:30px;padding:4px 8px;border-radius:8px;color:rgba(255,255,255,.85);font-size:12px;font-weight:600}
 .esv-credit{font-size:11.5px;line-height:1.45;color:var(--muted);padding-top:8px;border-top:1px solid var(--line)}
 
+/* V3.1: Split upgrade notice, 10-min warm-up card & Workout Builder */
+.upgrade-card{background:var(--wash);border:1.5px solid var(--pine);border-radius:12px;padding:11px 12px;margin-bottom:11px;display:grid;gap:8px}
+.upgrade-card strong{display:block;font-size:14px;color:var(--green)}
+.upgrade-card small{display:block;font-size:12px;color:var(--ink);line-height:1.38}
+.upgrade-btns{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.upgrade-go{flex:1;min-width:130px;min-height:36px;padding:6px 12px;border-radius:8px;background:var(--green);color:#fff;font-size:12.5px;font-weight:650}
+.upgrade-go:hover{background:var(--green-hover);color:#fff}
+.upgrade-skip{min-height:36px;padding:6px 10px;border-radius:8px;background:#fff;border:1px solid var(--line);color:var(--muted);font-size:12px;font-weight:600}
+.upgrade-skip:hover{border-color:var(--pine);color:var(--green)}
+
+.warmup-card{background:#fff;border:1px solid var(--wash-line);border-radius:12px;padding:9px 11px;margin-bottom:8px;display:grid;gap:8px}
+.warmup-card.done{background:#f7faf8;border-color:#c6d9cc}
+.wu-head{display:flex;align-items:center;justify-content:space-between;gap:7px}
+.wu-head-left{display:flex;align-items:center;gap:6px;min-width:0;flex:1;flex-wrap:wrap}
+.wu-head-left strong{font-size:13.5px;color:var(--green)}
+.wu-pill{padding:2px 7px;border-radius:999px;background:var(--wash);border:1px solid var(--wash-line);font:650 10.5px/1.2 var(--mono);color:var(--green);white-space:nowrap}
+.wu-pill.done{background:var(--pine);border-color:var(--pine);color:#fff}
+.wu-toggle-btn{flex:none;font-size:11.5px;font-weight:650;color:var(--pine);padding:3px 6px;border-radius:6px}
+.wu-toggle-btn:hover{background:var(--wash)}
+.wu-body{display:grid;gap:7px;padding-top:7px;border-top:1px solid #e2ebe5}
+.wu-body[hidden]{display:none}
+.wu-timer-row{display:flex;align-items:center;gap:6px;padding:6px 9px;border-radius:9px;background:var(--wash);border:1px solid var(--wash-line);flex-wrap:wrap}
+.wu-timer-lbl{font:650 10.5px/1 var(--mono);text-transform:uppercase;color:var(--muted);letter-spacing:.04em}
+.wu-clock{font:700 16px/1 var(--mono);color:var(--green);font-variant-numeric:tabular-nums}
+.wu-timer-btns{margin-left:auto;display:flex;align-items:center;gap:5px}
+.wu-tbtn{min-height:28px;padding:3px 10px;border-radius:7px;background:var(--green);color:#fff;font-size:12px;font-weight:650}
+.wu-tbtn:hover{background:var(--green-hover);color:#fff}
+.wu-tbtn.alt{background:#fff;border:1px solid var(--wash-line);color:var(--green)}
+.wu-tbtn.alt:hover{border-color:var(--pine);background:var(--wash)}
+.wu-steps{display:grid;gap:5px}
+.wu-step{width:100%;display:flex;align-items:flex-start;gap:8px;text-align:left;padding:6px 8px;border-radius:8px;background:#f8faf8;border:1px solid #e2eae4;font-size:12px;line-height:1.35;color:var(--ink)}
+.wu-step:hover{border-color:var(--pine)}
+.wu-step[aria-pressed=true]{background:var(--wash);border-color:var(--pine)}
+.wu-step[aria-pressed=true] span:last-child{text-decoration:line-through;color:var(--muted)}
+.wu-step .check{width:16px;height:16px;margin-top:1px;font-size:11px}
+
+.list-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+.list-actions .add-ex-btn{margin-top:0;font-size:12.5px;padding:6px 8px}
+.add-ex-btn.ai{border-color:var(--pine);background:var(--wash)}
+.builder-launch-btn{width:100%;min-height:40px;margin-top:2px;margin-bottom:10px;border-radius:10px;border:1px solid var(--wash-line);background:var(--wash);color:var(--green);font-size:13px;font-weight:650;padding:7px 12px;display:flex;align-items:center;justify-content:center;gap:6px}
+.builder-launch-btn:hover{border-color:var(--pine);background:#d5eadf}
+
+.pill-strip{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.choice-pill{min-height:31px;padding:4px 10px;border-radius:999px;background:#fff;border:1px solid var(--line);font-size:12px;font-weight:650;color:var(--ink)}
+.choice-pill:hover{border-color:var(--pine);color:var(--green)}
+.choice-pill[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fff}
+.builder-status-row{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.builder-ai-btn{flex:none;min-height:30px;padding:4px 10px;border-radius:8px;background:#fff;border:1px solid var(--wash-line);font-size:11.5px;font-weight:650;color:var(--green);white-space:nowrap}
+.builder-ai-btn:hover{border-color:var(--pine);background:var(--wash)}
+.builder-preview{background:#fff;border:1px solid var(--wash-line);border-radius:12px;padding:11px;display:grid;gap:8px}
+.builder-prev-head{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.builder-prev-head strong{font-size:14px;color:var(--green)}
+.builder-wu-box{background:#f7faf8;border:1px solid #dde7e0;border-radius:9px;padding:7px 9px;font-size:11.5px;color:var(--ink);display:grid;gap:3px}
+.builder-wu-box strong{color:var(--green)}
+.builder-moves{display:grid;gap:6px}
+.builder-move-row{display:flex;align-items:flex-start;justify-content:space-between;gap:8px;padding:6px 8px;border-radius:8px;border:1px solid #e3eae5;background:#fcfdfc}
+.builder-move-meta{min-width:0;flex:1}
+.builder-move-meta strong{display:block;font-size:12.5px;color:var(--ink)}
+.builder-move-meta small{display:block;font-size:11px;color:var(--muted);line-height:1.3}
+.ss-pill-sm{flex:none;display:inline-grid;place-items:center;width:19px;height:19px;border-radius:50%;font:700 10.5px/1 var(--mono);color:#fff}
+.ss-pill-sm.ss-a{background:var(--pine)}
+.ss-pill-sm.ss-b{background:var(--blue)}
+.ss-pill-sm.ss-c{background:var(--clay)}
+.ss-pill-sm.ss-d{background:var(--olive)}
+
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 
 @media(min-width:1100px){
@@ -554,12 +617,13 @@ h1,h2,h3,p,blockquote{margin:0}
   .three-fields .field{padding:6px 7px}
   .tab-btn{font-size:10.5px}
   .macro-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .list-actions{grid-template-columns:1fr}
 }
 </style>
 </head>
 <body>
 <main class="board">
-  <header class="boardhead"><h1>Barzel</h1><p>Version 3 · Works offline at $0 · Optional AI key</p></header>
+  <header class="boardhead"><h1>Barzel</h1><p>Version 3.1 · 60-80 min workouts · Offline $0 + optional Claude / ChatGPT</p></header>
   <div class="panels" id="panels"></div>
   <div id="announcement" role="status" class="sr"></div>
 </main>
@@ -984,51 +1048,135 @@ function diagramSvg(kind, exName) {
     '<g transform="translate(0,14)">' + body + '</g></svg>';
 }
 
+function defaultWarmupFor(routineName, isShort = false) {
+  const n = String(routineName || '').toLowerCase();
+  if (isShort) {
+    let mob = '2 min band pull-aparts, arm circles & 1 light warm-up set';
+    if (/leg|lower|squat/.test(n)) mob = '2 min hip circles, bodyweight squats & 1 light ramp-up set';
+    else if (/back|pull/.test(n)) mob = '2 min band pull-aparts, scapular pulls & 1 light pulldown set';
+    else if (/arm|bi|tri/.test(n)) mob = '2 min wrist/elbow circles & 1 light curl + pushdown set';
+    return {
+      minutes: 5,
+      items: [
+        '3 min brisk incline walk, bike, or rower',
+        mob
+      ]
+    };
+  }
+  let mobility = '3 min shoulder dislocates, band pull-aparts & scapular circles';
+  let ramp = '2 min empty bar + 1-2 light feeder sets on your first compound lift';
+  if (/chest|push/.test(n)) {
+    mobility = '3 min band pull-aparts, external rotations & dynamic chest stretches';
+    ramp = '2 min empty-bar bench press + 1-2 light ramp-up sets';
+  } else if (/back|pull/.test(n)) {
+    mobility = '3 min dead hangs, band pull-aparts & thoracic rotations';
+    ramp = '2 min light lat pulldown + 1-2 controlled warm-up sets on first lift';
+  } else if (/shoulder|delt/.test(n)) {
+    mobility = '3 min band pull-aparts, external rotations & wall slides';
+    ramp = '2 min empty-bar overhead press + light lateral raises';
+  } else if (/leg|lower|squat|deadlift/.test(n)) {
+    mobility = '3 min hip 90/90s, leg swings, ankle rocks & glute bridges';
+    ramp = '2 min bodyweight squats + 1-2 light empty-bar ramp-up sets';
+  } else if (/arm|bi|tri/.test(n)) {
+    mobility = '3 min elbow circles, wrist mobility & band triceps extensions';
+    ramp = '2 min light feeder sets (15-20 reps) on your first curl & pushdown';
+  }
+  return {
+    minutes: 10,
+    items: [
+      '5 min brisk incline treadmill, bike, or rower (easy nasal pace)',
+      mobility,
+      ramp
+    ]
+  };
+}
+
+function resolveRoutineWarmup(routine, isShort = false) {
+  if (isShort) return defaultWarmupFor(routine?.name || '', true);
+  const w = routine && routine.warmup;
+  if (w && Number.isFinite(Number(w.minutes)) && Number(w.minutes) > 0 && Array.isArray(w.items) && w.items.length) {
+    return {
+      minutes: Math.round(Number(w.minutes)),
+      items: w.items.map(x => String(x || '').trim()).filter(Boolean).slice(0, 6)
+    };
+  }
+  if (w && Number(w.minutes) === 0) return { minutes: 0, items: [] };
+  return defaultWarmupFor(routine?.name || '', false);
+}
+
+function estimateWorkoutMinutes(routine, isShort = false) {
+  if (isShort) return '~30 min';
+  const moves = Array.isArray(routine?.moves) ? routine.moves : [];
+  const w = resolveRoutineWarmup(routine, false);
+  const wuMin = w.minutes || 0;
+  const count = moves.length;
+  const low = Math.max(20, roundToRack(wuMin + count * 8.4, 5));
+  const high = Math.max(low + 10, roundToRack(wuMin + count * 10.3, 5));
+  return '~' + low + '-' + high + ' min';
+}
+
 function defaultRoutines() {
   return [
     {
       name: 'Chest',
+      warmup: defaultWarmupFor('Chest', false),
       moves: [
-        { name: 'Bench press', superset: 'A', maxWeight: 180, targetPct: 75, goalReps: 8, perHand: false, prior: [9, 8, 8] },
+        { name: 'Bench press', superset: 'None', maxWeight: 180, targetPct: 75, goalReps: 8, perHand: false, prior: [9, 8, 8] },
         { name: 'Incline dumbbell press', superset: 'A', maxWeight: 55, targetPct: 75, goalReps: 8, perHand: true, prior: [10, 9, 8] },
-        { name: 'Cable chest fly', superset: 'B', maxWeight: 60, targetPct: 70, goalReps: 12, perHand: false, prior: [12, 11, 10] },
-        { name: 'Dips', superset: 'B', maxWeight: null, targetPct: 75, goalReps: 8, perHand: false, prior: [] }
+        { name: 'Cable chest fly', superset: 'A', maxWeight: 60, targetPct: 70, goalReps: 12, perHand: false, prior: [12, 11, 10] },
+        { name: 'Dumbbell bench press', superset: 'B', maxWeight: 65, targetPct: 75, goalReps: 10, perHand: true, prior: [] },
+        { name: 'Pec deck fly', superset: 'B', maxWeight: 110, targetPct: 70, goalReps: 12, perHand: false, prior: [] },
+        { name: 'Dips', superset: 'None', maxWeight: null, targetPct: 75, goalReps: 10, perHand: false, prior: [] }
       ]
     },
     {
       name: 'Back',
+      warmup: defaultWarmupFor('Back', false),
       moves: [
-        { name: 'Lat pulldown', superset: 'A', maxWeight: 140, targetPct: 75, goalReps: 9, perHand: false, prior: [10, 9, 8] },
-        { name: 'Seated cable row', superset: 'A', maxWeight: 130, targetPct: 75, goalReps: 9, perHand: false, prior: [10, 9, 9] },
-        { name: 'Pendlay row', superset: 'B', maxWeight: 135, targetPct: 75, goalReps: 8, perHand: false, prior: [8, 8, 7] },
-        { name: 'Face pull', superset: 'B', maxWeight: 60, targetPct: 75, goalReps: 12, perHand: false, prior: [12, 12, 11] }
+        { name: 'Pull-ups', superset: 'None', maxWeight: null, targetPct: 75, goalReps: 8, perHand: false, prior: [] },
+        { name: 'Pendlay row', superset: 'None', maxWeight: 135, targetPct: 75, goalReps: 8, perHand: false, prior: [8, 8, 7] },
+        { name: 'Lat pulldown', superset: 'A', maxWeight: 140, targetPct: 75, goalReps: 10, perHand: false, prior: [10, 9, 8] },
+        { name: 'Seated cable row', superset: 'A', maxWeight: 130, targetPct: 75, goalReps: 10, perHand: false, prior: [10, 9, 9] },
+        { name: 'Single-arm dumbbell row', superset: 'B', maxWeight: 65, targetPct: 75, goalReps: 10, perHand: true, prior: [] },
+        { name: 'Face pull', superset: 'B', maxWeight: 60, targetPct: 75, goalReps: 15, perHand: false, prior: [12, 12, 11] }
       ]
     },
     {
       name: 'Shoulders',
+      warmup: defaultWarmupFor('Shoulders', false),
       moves: [
-        { name: 'Overhead press', superset: 'A', maxWeight: 115, targetPct: 75, goalReps: 8, perHand: false, prior: [8, 8, 7] },
+        { name: 'Overhead press', superset: 'None', maxWeight: 115, targetPct: 75, goalReps: 8, perHand: false, prior: [8, 8, 7] },
+        { name: 'Dumbbell shoulder press', superset: 'A', maxWeight: 50, targetPct: 75, goalReps: 10, perHand: true, prior: [9, 8, 8] },
         { name: 'Lateral raise', superset: 'A', maxWeight: 20, targetPct: 75, goalReps: 12, perHand: true, prior: [12, 11, 10] },
-        { name: 'Dumbbell shoulder press', superset: 'B', maxWeight: 50, targetPct: 75, goalReps: 8, perHand: true, prior: [9, 8, 8] },
-        { name: 'Rear delt fly', superset: 'B', maxWeight: 25, targetPct: 70, goalReps: 12, perHand: true, prior: [12, 11, 10] }
+        { name: 'Arnold press', superset: 'B', maxWeight: 40, targetPct: 75, goalReps: 10, perHand: true, prior: [] },
+        { name: 'Rear delt fly', superset: 'B', maxWeight: 25, targetPct: 70, goalReps: 12, perHand: true, prior: [12, 11, 10] },
+        { name: 'Cable lateral raise', superset: 'C', maxWeight: 20, targetPct: 70, goalReps: 15, perHand: false, prior: [] },
+        { name: 'Barbell shrug', superset: 'C', maxWeight: 185, targetPct: 75, goalReps: 12, perHand: false, prior: [] }
       ]
     },
     {
       name: 'Legs',
+      warmup: defaultWarmupFor('Legs', false),
       moves: [
-        { name: 'Back squat', superset: 'A', maxWeight: 225, targetPct: 75, goalReps: 8, perHand: false, prior: [8, 8, 7] },
-        { name: 'Romanian deadlift', superset: 'A', maxWeight: 185, targetPct: 75, goalReps: 8, perHand: false, prior: [9, 8, 8] },
-        { name: 'Leg press', superset: 'B', maxWeight: 260, targetPct: 75, goalReps: 10, perHand: false, prior: [10, 10, 9] },
-        { name: 'Standing calf raise', superset: 'B', maxWeight: 120, targetPct: 75, goalReps: 12, perHand: false, prior: [12, 12, 10] }
+        { name: 'Back squat', superset: 'None', maxWeight: 225, targetPct: 75, goalReps: 8, perHand: false, prior: [8, 8, 7] },
+        { name: 'Romanian deadlift', superset: 'None', maxWeight: 185, targetPct: 75, goalReps: 8, perHand: false, prior: [9, 8, 8] },
+        { name: 'Leg press', superset: 'A', maxWeight: 260, targetPct: 75, goalReps: 10, perHand: false, prior: [10, 10, 9] },
+        { name: 'Bulgarian split squat', superset: 'A', maxWeight: 40, targetPct: 75, goalReps: 10, perHand: true, prior: [] },
+        { name: 'Leg extension', superset: 'B', maxWeight: 130, targetPct: 75, goalReps: 12, perHand: false, prior: [] },
+        { name: 'Seated leg curl', superset: 'B', maxWeight: 115, targetPct: 75, goalReps: 12, perHand: false, prior: [] },
+        { name: 'Standing calf raise', superset: 'None', maxWeight: 120, targetPct: 75, goalReps: 15, perHand: false, prior: [12, 12, 10] }
       ]
     },
     {
       name: 'Arms',
+      warmup: defaultWarmupFor('Arms', false),
       moves: [
         { name: 'EZ bar curl', superset: 'A', maxWeight: 85, targetPct: 75, goalReps: 10, perHand: false, prior: [10, 9, 9] },
-        { name: 'Rope pushdown', superset: 'A', maxWeight: 100, targetPct: 70, goalReps: 10, perHand: false, prior: [12, 11, 10] },
-        { name: 'Dumbbell hammer curl', superset: 'B', maxWeight: 40, targetPct: 75, goalReps: 10, perHand: true, prior: [10, 10, 9] },
-        { name: 'Overhead triceps extension', superset: 'B', maxWeight: 70, targetPct: 75, goalReps: 10, perHand: false, prior: [11, 10, 10] }
+        { name: 'Close-grip bench press', superset: 'A', maxWeight: 155, targetPct: 75, goalReps: 8, perHand: false, prior: [] },
+        { name: 'Incline dumbbell curl', superset: 'B', maxWeight: 35, targetPct: 75, goalReps: 10, perHand: true, prior: [] },
+        { name: 'Overhead triceps extension', superset: 'B', maxWeight: 70, targetPct: 75, goalReps: 10, perHand: false, prior: [11, 10, 10] },
+        { name: 'Dumbbell hammer curl', superset: 'C', maxWeight: 40, targetPct: 75, goalReps: 10, perHand: true, prior: [10, 10, 9] },
+        { name: 'Rope pushdown', superset: 'C', maxWeight: 100, targetPct: 70, goalReps: 12, perHand: false, prior: [12, 11, 10] }
       ]
     }
   ];
@@ -1172,7 +1320,7 @@ panels.innerHTML = captions.map((label, i) => {
   if (i === 3 || i === 6 || i === 7) attrs.push('data-hub="1"');
   if (i === 3 || i === 4 || i === 5) attrs.push('data-history="1"');
   let extra = '';
-  if (i === 0) extra = '<section class="sheet" id="routine-sheet" aria-label="Edit split and routines" hidden></section>';
+  if (i === 0) extra = '<section class="sheet" id="routine-sheet" aria-label="Edit split and routines" hidden></section><section class="sheet" id="builder-sheet" aria-label="Build or enhance workout" hidden></section>';
   else if (i === 1) extra = '<section class="sheet" id="add-exercise-sheet" aria-label="Add exercise" hidden></section><section class="sheet verse-sheet" id="verse-sheet" aria-label="Before you lift" hidden></section>';
   else if (i === 2) extra = '<section class="sheet" id="history-sheet" aria-label="Exercise history" hidden></section><section class="sheet" id="max-sheet" aria-label="Edit max and target" hidden></section><section class="sheet" id="edit-set-sheet" aria-label="Edit logged set" hidden></section>';
   else if (i === 3) extra = '<section class="sheet" id="data-sheet" aria-label="Saved data" hidden></section><section class="sheet" id="install-sheet" aria-label="Install Barzel on iPhone" hidden></section>';
@@ -1198,7 +1346,7 @@ let coachMessages = defaultCoachMessages();
 let aiConfig = { provider: 'claude', apiKey: '', model: 'claude-sonnet-5-5' };
 
 function defaultPrefs() {
-  return { restChime: false, restGoalSec: 90, barWeight: 45 };
+  return { restChime: false, restGoalSec: 90, barWeight: 45, dismissedSplitUpgrade: false };
 }
 
 let pick = { routine: 0, short: false };
@@ -1220,6 +1368,7 @@ let addExDraft = { open: false, name: '', muscle: 'All', group: 'None', max: '',
 let maxDraft = { open: false, max: '', pct: '', reps: '', note: '', confirmRemove: false, removeSaved: false, error: '' };
 let editSetUi = { open: false, setIdx: -1, weight: '', reps: '', level: 1, warmup: false, confirmDelete: false, error: '' };
 let routineUi = { open: false, dayIdx: 0, dayName: '', newDayName: '', addMoveName: '', confirmDeleteDay: false, status: '', error: '' };
+let builderUi = { open: false, returnPage: 0, dayIdx: 0, minutes: 75, warmupMin: 10, style: 'balanced', focusNote: '', busy: false, error: '', status: '', plan: null };
 let dataUi = { open: false, confirmClear: false, confirmRestore: false, status: '' };
 let installUi = { open: false, copied: false };
 let aiUi = { open: false, provider: 'claude', apiKey: '', model: 'claude-sonnet-5-5', testing: false, testStatus: '', testOk: null, error: '' };
@@ -1369,6 +1518,105 @@ function buildMoveFromSpec(spec) {
   };
 }
 
+function createWarmupSessionState(routine, isShort = false) {
+  const wu = resolveRoutineWarmup(routine, isShort);
+  return {
+    minutes: wu.minutes,
+    items: wu.items.map(text => ({ text, done: false })),
+    expanded: wu.minutes > 0 && wu.items.length > 0,
+    elapsedSec: 0,
+    startedAt: null,
+    doneChimed: false
+  };
+}
+
+function isWarmupRunning(wu) {
+  return Boolean(wu && typeof wu.startedAt === 'number' && Number.isFinite(wu.startedAt) && wu.startedAt > 0);
+}
+
+function warmupRemainingSec(wu, now = Date.now()) {
+  if (!wu || !wu.minutes) return 0;
+  const total = Math.round(Number(wu.minutes) * 60);
+  const activeSec = isWarmupRunning(wu) ? secondsSince(wu.startedAt, now) : 0;
+  return Math.max(0, total - (Number(wu.elapsedSec) || 0) - activeSec);
+}
+
+function hasCompactStarterSplit() {
+  if (prefs.dismissedSplitUpgrade) return false;
+  if (!Array.isArray(routines) || routines.length < 4) return false;
+  const starterNames = new Set(['chest', 'back', 'shoulders', 'legs', 'arms']);
+  const matchesStarter = routines.filter(r => starterNames.has(String(r?.name || '').trim().toLowerCase())).length >= 4;
+  if (!matchesStarter) return false;
+  return routines.every(r => Array.isArray(r?.moves) && r.moves.length <= 4);
+}
+
+function upgradeStarterSplit() {
+  const savedMoveMap = new Map();
+  routines.forEach(r => {
+    (r.moves || []).forEach(m => {
+      const k = String(m?.name || '').trim().toLowerCase();
+      if (!k) return;
+      const prev = savedMoveMap.get(k);
+      const hasCustomMax = m.maxWeight !== null && m.maxWeight !== undefined && Number.isFinite(Number(m.maxWeight)) && Number(m.maxWeight) > 0;
+      if (!prev || hasCustomMax) {
+        savedMoveMap.set(k, {
+          maxWeight: hasCustomMax ? Number(m.maxWeight) : (prev ? prev.maxWeight : null),
+          targetPct: Number.isFinite(Number(m.targetPct)) ? Number(m.targetPct) : 75,
+          goalReps: Number.isInteger(Number(m.goalReps)) && Number(m.goalReps) >= 1 ? Number(m.goalReps) : 8,
+          note: typeof m.note === 'string' && m.note.trim() ? m.note.trim() : (prev ? prev.note : '')
+        });
+      }
+    });
+  });
+
+  const upgradedDefaults = defaultRoutines();
+  const byName = new Map(upgradedDefaults.map(r => [r.name.toLowerCase(), r]));
+  const seenDefaultNames = new Set();
+
+  const nextRoutines = routines.map(r => {
+    const key = String(r?.name || '').trim().toLowerCase();
+    const tpl = byName.get(key);
+    if (!tpl) return r;
+    seenDefaultNames.add(key);
+    const moves = tpl.moves.map(m => {
+      const saved = savedMoveMap.get(m.name.toLowerCase());
+      return saved
+        ? {
+            ...m,
+            maxWeight: saved.maxWeight !== null ? saved.maxWeight : m.maxWeight,
+            targetPct: saved.targetPct || m.targetPct,
+            goalReps: saved.goalReps || m.goalReps,
+            note: saved.note || m.note || ''
+          }
+        : m;
+    });
+    return { name: r.name, warmup: tpl.warmup, moves };
+  });
+
+  upgradedDefaults.forEach(tpl => {
+    if (!seenDefaultNames.has(tpl.name.toLowerCase())) {
+      nextRoutines.push(tpl);
+    }
+  });
+
+  routines = nextRoutines;
+  routines.forEach(r => {
+    r.moves.forEach(m => {
+      if (!library.some(x => x.toLowerCase() === m.name.toLowerCase())) {
+        library.push(m.name);
+      }
+    });
+  });
+  if (!routines[pick.routine]) pick.routine = 0;
+  prefs.dismissedSplitUpgrade = true;
+  if (!session || session.events.length === 0 || session.finished) {
+    newSession();
+  }
+  persistState();
+  render();
+  announce('Upgraded split to 60-80 minute workouts. Your history and saved maxes stayed intact.');
+}
+
 function newSession() {
   const safeRoutine = routines[pick.routine] ? pick.routine : 0;
   pick.routine = safeRoutine;
@@ -1398,6 +1646,7 @@ function newSession() {
     restChimed: false,
     events: [],
     moves,
+    warmup: createWarmupSessionState(routine, pick.short),
     verseIndex: verseIdx,
     verseExpanded: false,
     error: ''
@@ -1518,7 +1767,8 @@ function loadState() {
     prefs = {
       restChime: Boolean(parsed.prefs?.restChime),
       restGoalSec: [60, 90, 120, 180].includes(rawGoal) ? rawGoal : 90,
-      barWeight: [45, 35, 25].includes(rawBar) ? rawBar : 45
+      barWeight: [45, 35, 25].includes(rawBar) ? rawBar : 45,
+      dismissedSplitUpgrade: Boolean(parsed.prefs?.dismissedSplitUpgrade)
     };
     bodyScans = Array.isArray(parsed.bodyScans) ? parsed.bodyScans : [];
     cardioLog = Array.isArray(parsed.cardioLog) ? parsed.cardioLog : defaultCardioLog();
@@ -1544,6 +1794,18 @@ function loadState() {
         session.verseExpanded = false;
       }
       session.restChimed = Boolean(session.restChimed);
+      if (!session.warmup || !Array.isArray(session.warmup.items)) {
+        session.warmup = createWarmupSessionState(routines[session.routine], Boolean(session.short));
+      } else {
+        session.warmup = {
+          minutes: Number.isFinite(Number(session.warmup.minutes)) ? Number(session.warmup.minutes) : 10,
+          items: session.warmup.items.map(it => ({ text: String(it?.text || ''), done: Boolean(it?.done) })).filter(it => it.text),
+          expanded: typeof session.warmup.expanded === 'boolean' ? session.warmup.expanded : true,
+          elapsedSec: Number.isFinite(Number(session.warmup.elapsedSec)) ? Number(session.warmup.elapsedSec) : 0,
+          startedAt: (typeof session.warmup.startedAt === 'number' && Number.isFinite(session.warmup.startedAt) && session.warmup.startedAt > 0) ? session.warmup.startedAt : null,
+          doneChimed: Boolean(session.warmup.doneChimed)
+        };
+      }
       session.moves.forEach(m => {
         if (m.draft && typeof m.draft.warmup !== 'boolean') m.draft.warmup = false;
       });
@@ -1942,6 +2204,25 @@ function timerSlot() {
 }
 
 function refreshTimers(now = Date.now()) {
+  if (session && !session.finished && session.warmup && session.warmup.minutes > 0 && isWarmupRunning(session.warmup)) {
+    const rem = warmupRemainingSec(session.warmup, now);
+    const clockText = restClock(rem);
+    const wClock = document.querySelector('#screen1 [data-warmup-clock]');
+    const wPill = document.querySelector('#screen1 [data-warmup-pill-clock]');
+    if (wClock && wClock.textContent !== clockText) wClock.textContent = clockText;
+    if (wPill && wPill.textContent !== clockText) wPill.textContent = clockText;
+    if (rem <= 0) {
+      session.warmup.elapsedSec = Math.round(Number(session.warmup.minutes) * 60);
+      session.warmup.startedAt = null;
+      if (!session.warmup.doneChimed) {
+        session.warmup.doneChimed = true;
+        if (prefs.restChime) playRestChime(false);
+      }
+      persistState();
+      announce('Warm-up timer finished.');
+      renderList();
+    }
+  }
   const slots = document.querySelectorAll('.timer-slot');
   if (!session || session.finished || !Number.isFinite(session.lastLoggedAt)) {
     slots.forEach(slot => { if (slot.firstChild) slot.replaceChildren(); });
@@ -2340,6 +2621,18 @@ function renderHub() {
   screens[5].innerHTML = progressView(progressMove);
 }
 
+function upgradeCardHtml() {
+  if (!hasCompactStarterSplit()) return '';
+  return '<div class="upgrade-card">' +
+    '<strong>Upgrade to 60-80 min workouts</strong>' +
+    '<small>Your saved split has 4 lifts per day. Upgrade to 6-7 lifts + a 10-min warm-up per day without losing your history or saved maxes.</small>' +
+    '<div class="upgrade-btns">' +
+      '<button type="button" class="upgrade-go" data-action="upgrade-starter-split">Upgrade split now</button>' +
+      '<button type="button" class="upgrade-skip" data-action="dismiss-split-upgrade">Keep 4 lifts</button>' +
+    '</div>' +
+  '</div>';
+}
+
 function renderRoutineSheet() {
   const sheet = document.getElementById('routine-sheet');
   if (!routineUi.open) {
@@ -2354,8 +2647,11 @@ function renderRoutineSheet() {
 
   const moveRows = day.moves.map((m, i) => {
     const info = (m.maxWeight ? m.maxWeight + ' lb max · ' : '') + (m.targetPct ?? 75) + '% × ' + (m.goalReps ?? 8);
+    const ssPill = m.superset && m.superset !== 'None'
+      ? ' · <span class="ss-pill-sm ' + ssBadgeClass(m.superset) + '">' + esc(m.superset) + '</span>'
+      : '';
     return '<div class="routine-row">' +
-      '<div class="routine-row-meta"><strong>' + esc(m.name) + '</strong><small>' + esc(info) + (m.superset && m.superset !== 'None' ? ' · <span style="white-space:nowrap">Superset ' + esc(m.superset) + '</span>' : '') + '</small></div>' +
+      '<div class="routine-row-meta"><strong>' + esc(m.name) + '</strong><small>' + esc(info) + ssPill + '</small></div>' +
       '<div class="routine-row-btns">' +
         '<button type="button" class="ico-btn" data-action="routine-move-up" data-id="' + i + '" aria-label="Move ' + esc(m.name) + ' up"' + (i === 0 ? ' disabled' : '') + '>↑</button>' +
         '<button type="button" class="ico-btn" data-action="routine-move-down" data-id="' + i + '" aria-label="Move ' + esc(m.name) + ' down"' + (i === day.moves.length - 1 ? ' disabled' : '') + '>↓</button>' +
@@ -2382,6 +2678,7 @@ function renderRoutineSheet() {
       '<h3 class="sheet-title">Edit split &amp; share</h3>' +
     '</div>' +
     '<div class="sheet-body"><div class="sheet-scroll"><div class="sheet-form">' +
+      upgradeCardHtml() +
       '<div><span class="minor">Workout days</span><div class="routine-tabs" style="margin-top:6px">' + dayTabs + '</div></div>' +
       '<div class="inline-row">' +
         '<div class="field"><label for="routine-day-name">Day name</label><input id="routine-day-name" type="text"></div>' +
@@ -2418,6 +2715,108 @@ function renderRoutineSheet() {
   if (newInput) newInput.value = routineUi.newDayName || '';
 }
 
+function renderBuilderSheet() {
+  const sheet = document.getElementById('builder-sheet');
+  if (!sheet) return;
+  if (!builderUi.open) {
+    sheet.hidden = true;
+    return;
+  }
+  if (!routines[builderUi.dayIdx]) builderUi.dayIdx = 0;
+  const live = hasLiveAi();
+  const statusTitle = live
+    ? ('Live AI · ' + (aiConfig.provider === 'openai' ? 'ChatGPT' : 'Claude'))
+    : 'Offline Builder · Free $0';
+  const statusSub = live
+    ? 'Uses your recent workouts, body stats, and saved maxes to build a complete session.'
+    : 'Works free offline using your 56-exercise library, or connect a Claude or ChatGPT key for custom AI workouts.';
+
+  const dayPills = routines.map((r, i) =>
+    '<button type="button" class="choice-pill" data-action="builder-day" data-id="' + i + '" aria-pressed="' + (i === builderUi.dayIdx) + '">' + esc(r.name) + '</button>'
+  ).join('');
+
+  const lenPills = [
+    [45, '45m (5 lifts)'],
+    [65, '65m (6 lifts)'],
+    [75, '75m (7 lifts)'],
+    [85, '85m (8 lifts)']
+  ].map(([m, lbl]) =>
+    '<button type="button" class="choice-pill" data-action="builder-minutes" data-min="' + m + '" aria-pressed="' + (builderUi.minutes === m) + '">' + lbl + '</button>'
+  ).join('');
+
+  const wuPills = [
+    [10, '10 min'],
+    [5, '5 min'],
+    [0, 'None']
+  ].map(([w, lbl]) =>
+    '<button type="button" class="choice-pill" data-action="builder-warmup" data-wu="' + w + '" aria-pressed="' + (builderUi.warmupMin === w) + '">' + lbl + '</button>'
+  ).join('');
+
+  const stylePills = [
+    ['balanced', 'Muscle & strength'],
+    ['strength', 'Heavy strength'],
+    ['supersets', 'Fast supersets'],
+    ['joint', 'Joint-friendly']
+  ].map(([k, lbl]) =>
+    '<button type="button" class="choice-pill" data-action="builder-style" data-style="' + k + '" aria-pressed="' + (builderUi.style === k) + '">' + lbl + '</button>'
+  ).join('');
+
+  let previewHtml = '';
+  if (builderUi.plan) {
+    const p = builderUi.plan;
+    const wuBox = p.warmupMinutes > 0 && p.warmupItems.length
+      ? '<div class="builder-wu-box"><strong>' + p.warmupMinutes + '-min warm-up</strong>' +
+          p.warmupItems.map(item => '<div>· ' + esc(item) + '</div>').join('') +
+        '</div>'
+      : '';
+    const moveRows = p.moves.map((m, idx) => {
+      const badge = m.superset && m.superset !== 'None'
+        ? '<span class="ss-pill-sm ' + ssBadgeClass(m.superset) + '">' + esc(m.superset) + '</span>'
+        : '';
+      const specLine = '3 × ' + m.goalReps + ' reps · ' + m.targetPct + '% max' + (m.maxWeight ? ' (' + m.maxWeight + ' lb max)' : '') + (m.note ? ' · ' + m.note : '');
+      return '<div class="builder-move-row">' +
+        '<div class="builder-move-meta"><strong>' + (idx + 1) + '. ' + esc(m.name) + '</strong><small>' + esc(specLine) + '</small></div>' +
+        badge +
+      '</div>';
+    }).join('');
+    previewHtml =
+      '<div class="builder-preview">' +
+        '<div class="builder-prev-head"><strong>' + esc(p.dayName) + ' (' + p.moves.length + ' lifts)</strong><span class="wu-pill">' + (p.source === 'ai' ? 'AI generated' : 'Offline builder') + ' · ~' + p.targetMinutes + ' min</span></div>' +
+        '<p class="scan-note" style="color:var(--ink)">' + esc(p.summary) + '</p>' +
+        wuBox +
+        '<div class="builder-moves">' + moveRows + '</div>' +
+        '<button type="button" class="primary" data-action="apply-builder-today">Load into today\'s workout</button>' +
+        '<button type="button" class="secondary" data-action="apply-builder-routine">Save as default ' + esc(p.dayName) + ' split</button>' +
+      '</div>';
+  }
+
+  sheet.innerHTML =
+    '<div class="sheet-head">' +
+      '<button type="button" class="back" data-action="close-builder-sheet">‹ &nbsp;Back</button>' +
+      '<h3 class="sheet-title">Workout Builder</h3>' +
+    '</div>' +
+    '<div class="sheet-body"><div class="sheet-scroll"><div class="sheet-form">' +
+      '<div class="data-card" style="gap:6px">' +
+        '<div class="builder-status-row"><strong>' + esc(statusTitle) + '</strong><button type="button" class="builder-ai-btn" data-action="open-ai-from-builder">' + (live ? 'AI settings' : 'Connect API key') + '</button></div>' +
+        '<small>' + esc(statusSub) + '</small>' +
+      '</div>' +
+      '<div><span class="minor">Workout day</span><div class="pill-strip">' + dayPills + '</div></div>' +
+      '<div><span class="minor">Total session time (incl. warm-up)</span><div class="pill-strip">' + lenPills + '</div></div>' +
+      '<div><span class="minor">Warm-up length</span><div class="pill-strip">' + wuPills + '</div></div>' +
+      '<div><span class="minor">Training style</span><div class="pill-strip">' + stylePills + '</div></div>' +
+      '<div class="field"><label for="builder-focus-input">Focus, injuries, or equipment (optional)</label><input id="builder-focus-input" type="text" placeholder="e.g. More side delts, dumbbells only, protect lower back"></div>' +
+      '<button type="button" class="primary" data-action="generate-workout-plan"' + (builderUi.busy ? ' disabled' : '') + '>' + (builderUi.busy ? 'Building workout...' : (live ? 'Build with Live AI' : 'Build offline workout')) + '</button>' +
+      '<p id="builder-error" class="error" role="alert">' + esc(builderUi.error) + '</p>' +
+      '<p id="builder-status" class="status-note" role="status">' + esc(builderUi.status) + '</p>' +
+      previewHtml +
+    '</div></div>' +
+    '<div class="home" aria-hidden="true"></div></div>';
+  sheet.hidden = false;
+
+  const focusEl = document.getElementById('builder-focus-input');
+  if (focusEl) focusEl.value = builderUi.focusNote || '';
+}
+
 function renderStart() {
   const analysis = analyzeTraining();
   const same = pick.routine === session.routine && pick.short === session.short;
@@ -2426,18 +2825,24 @@ function renderStart() {
   const options = routines.map((routine, i) => {
     const st = analysis.splitStatus[i];
     const badge = i === analysis.suggestedIndex ? '<span class="suggest-tag">Suggested</span>' : '';
-    const sub = routine.moves.length + ' exercises · Last: ' + st.longText;
+    const dur = estimateWorkoutMinutes(routine, pick.short);
+    const exWord = routine.moves.length === 1 ? 'exercise' : 'exercises';
+    const sub = routine.moves.length + ' ' + exWord + ' · ' + dur + ' · Last: ' + st.longText;
     return '<button class="choice" data-action="choose" data-id="' + i + '" aria-pressed="' + (pick.routine === i) + '"><span><strong>' + esc(routine.name) +
       '</strong><small>' + esc(sub) + '</small></span><span class="choice-right">' + badge + '<span class="radio" aria-hidden="true"></span></span></button>';
   }).join('');
   screens[0].innerHTML =
     '<div class="ascent-head"><div class="topline">' + back('home', 'Home') + head('Barzel') + '</div>' +
     title('Start workout') + '<p class="sub">' + routines.length + '-day split · What are you training today?</p></div>' +
-    '<div class="screen-body"><div class="section" style="margin-top:0"><div class="labelrow"><span class="minor">Your ' + routines.length + '-day split</span><button type="button" class="split-edit-btn" data-action="open-routine-sheet">Edit split</button></div><div class="choices">' + options + '</div></div>' +
+    '<div class="screen-body">' +
+      upgradeCardHtml() +
+      '<div class="section" style="margin-top:0"><div class="labelrow"><span class="minor">Your ' + routines.length + '-day split</span><button type="button" class="split-edit-btn" data-action="open-routine-sheet">Edit split</button></div><div class="choices">' + options + '</div></div>' +
     '<button class="optional" data-action="short" aria-pressed="' + pick.short + '"><span class="check" aria-hidden="true">' + (pick.short ? '✓' : '') + '</span>30-minute version</button>' +
+    '<button type="button" class="builder-launch-btn" data-action="open-builder-sheet">Build / Enhance with AI</button>' +
     '<div class="foot" style="padding-top:8px">' + primary('start', resume ? 'Resume workout' : 'Start workout') + (hasLogs && !same ? '<p class="sub">Finish your current session before starting a different one. <button class="back" data-action="list">Resume session</button></p>' : '') + '</div></div>' +
     tabBar('lift');
   renderRoutineSheet();
+  renderBuilderSheet();
 }
 
 function addExChipsHtml(query = '', muscle = 'All') {
@@ -2568,34 +2973,73 @@ function renderList() {
       '<div class="verse-bar-body"' + (session.verseExpanded ? '' : ' hidden') + '>&ldquo;' + esc(v.text) + '&rdquo;</div>' +
     '</button>';
 
-  const groups = [];
-  const seenGroup = new Set();
+  const wu = session.warmup;
+  let warmupHtml = '';
+  if (wu && wu.minutes > 0 && Array.isArray(wu.items) && wu.items.length) {
+    const doneSteps = wu.items.filter(it => it.done).length;
+    const allStepsDone = doneSteps === wu.items.length;
+    const rem = warmupRemainingSec(wu);
+    const running = isWarmupRunning(wu);
+    const isDone = allStepsDone || wu.doneChimed;
+    const pillHtml = running
+      ? '<span class="wu-pill" data-warmup-pill-clock>' + restClock(rem) + '</span>'
+      : '<span class="wu-pill' + (isDone ? ' done' : '') + '">' + (isDone ? 'Done ✓' : (doneSteps + '/' + wu.items.length + ' done')) + '</span>';
+    const stepsHtml = wu.items.map((it, idx) =>
+      '<button type="button" class="wu-step" data-action="toggle-warmup-step" data-id="' + idx + '" aria-pressed="' + Boolean(it.done) + '">' +
+        '<span class="check' + (it.done ? ' on' : '') + '" aria-hidden="true">' + (it.done ? '✓' : '') + '</span>' +
+        '<span>' + esc(it.text) + '</span>' +
+      '</button>'
+    ).join('');
+    warmupHtml =
+      '<div class="warmup-card' + (isDone ? ' done' : '') + '">' +
+        '<div class="wu-head">' +
+          '<div class="wu-head-left"><strong>' + wu.minutes + '-min warm-up</strong>' + pillHtml + '</div>' +
+          '<button type="button" class="wu-toggle-btn" data-action="toggle-warmup-card" aria-expanded="' + Boolean(wu.expanded) + '">' + (wu.expanded ? 'Hide' : 'Show') + '</button>' +
+        '</div>' +
+        '<div class="wu-body"' + (wu.expanded ? '' : ' hidden') + '>' +
+          '<div class="wu-timer-row">' +
+            '<span class="wu-timer-lbl">' + (running ? 'Warming up' : (rem === 0 ? 'Complete' : 'Timer')) + '</span>' +
+            '<span class="wu-clock" data-warmup-clock>' + restClock(rem) + '</span>' +
+            '<div class="wu-timer-btns">' +
+              '<button type="button" class="wu-tbtn" data-action="toggle-warmup-timer">' + (running ? 'Pause' : (wu.elapsedSec > 0 && rem > 0 ? 'Resume' : 'Start')) + '</button>' +
+              '<button type="button" class="wu-tbtn alt" data-action="reset-warmup-timer">Reset</button>' +
+            '</div>' +
+          '</div>' +
+          '<div class="wu-steps">' + stepsHtml + '</div>' +
+        '</div>' +
+      '</div>';
+  }
+
+  const runs = [];
   session.moves.forEach((m, i) => {
-    const key = m.supersetTotal >= 2 ? 'Superset ' + m.superset : 'Standalone';
-    if (!seenGroup.has(key)) {
-      seenGroup.add(key);
-      groups.push({ label: key, paired: m.supersetTotal >= 2, items: [] });
+    const isPaired = m.supersetTotal >= 2 && m.superset && m.superset !== 'None';
+    const key = isPaired ? 'pair-' + m.superset : 'single';
+    const lastRun = runs[runs.length - 1];
+    if (lastRun && lastRun.key === key) {
+      lastRun.items.push({ m, i });
+    } else {
+      runs.push({ key, paired: isPaired, items: [{ m, i }] });
     }
-    groups.find(g => g.label === key).items.push({ m, i });
   });
 
-  const groupsHtml = groups.map(g => {
-    const rows = g.items.map(({ m, i }) => {
+  const groupsHtml = runs.map(run => {
+    const rows = run.items.map(({ m, i }) => {
       const n = workingSetCount(m);
-      const wu = warmupSetCount(m);
-      const cls = n >= 3 ? 'done' : ((n > 0 || wu > 0) ? 'some' : '');
+      const wuCnt = warmupSetCount(m);
+      const cls = n >= 3 ? 'done' : ((n > 0 || wuCnt > 0) ? 'some' : '');
       const ssClass = ssBadgeClass(m.superset);
       const orderNote = m.orderLogged ? ' · ' + ordinal(m.orderLogged) + ' today' : '';
-      const wuNote = wu > 0 ? ' · ' + wu + ' warm-up' : '';
+      const wuNote = wuCnt > 0 ? ' · ' + wuCnt + ' warm-up' : '';
       const shownW = m.draft.weight !== '' ? m.draft.weight : calcTargetInfo(m).weight;
       const rightText = shownW !== '' ? shownW + ' lb ›' : m.targetPct + '% max ›';
-      const badge = g.paired ? '<span class="ex-ss-badge ' + ssClass + '">' + esc(m.superset) + '</span>' : '';
+      const showBadge = m.supersetTotal >= 2 && m.superset && m.superset !== 'None';
+      const badge = showBadge ? '<span class="ex-ss-badge ' + ssClass + '">' + esc(m.superset) + '</span>' : '';
       return '<button class="ex-item' + (i === session.index ? ' current' : '') + '" data-action="move" data-id="' + i + '">' +
         '<span class="ex-icon-wrap" aria-hidden="true"><span class="ex-circle ' + cls + '">' + (cls === 'done' ? checkSvg(13) : '') + '</span>' + badge + '</span>' +
         '<span class="ex-meta"><strong>' + esc(m.name) + '</strong><small>' + n + ' of 3 sets' + wuNote + ' · ' + m.targetPct + '% max' + orderNote + '</small></span>' +
         '<span class="ex-right">' + rightText + '</span></button>';
     }).join('');
-    return '<div class="ex-group"><div class="ex-group-head">' + esc(g.label) + '</div><div class="ex-list' + (g.paired ? ' paired' : '') + '">' + rows + '</div></div>';
+    return '<div class="ex-list' + (run.paired && run.items.length >= 2 ? ' paired' : '') + '">' + rows + '</div>';
   }).join('');
 
   const rightTop = session.events.length === 0
@@ -2605,12 +3049,18 @@ function renderList() {
   screens[1].innerHTML =
     '<div class="ascent-head"><div class="topline">' + back('home', 'Pause / Home') + rightTop + '</div>' +
     title(routine) +
-    '<p class="sub">' + (session.short ? '30-minute version · ' : '') + 'Open any exercise, in any order. Matching letters are supersets.</p></div>' +
+    '<p class="sub">' + (session.short ? '30-minute version · ' : '') + 'Open any exercise, in any order. Matching letters pair together.</p></div>' +
     '<div class="screen-body">' +
       verseBar +
+      warmupHtml +
       timerSlot() +
       '<div class="section" style="margin-top:4px"><div class="labelrow"><span class="minor">Session progress</span><span class="tiny">' + workingCount + ' / ' + total + ' sets</span></div><div class="progress"><span style="width:' + Math.min(100, (workingCount / Math.max(1, total)) * 100) + '%"></span></div></div>' +
-      '<div class="section"><div class="ex-groups">' + groupsHtml + '</div><button type="button" class="add-ex-btn" data-action="open-add-exercise">+ Add exercise</button></div>' +
+      '<div class="section"><div class="ex-groups">' + groupsHtml + '</div>' +
+        '<div class="list-actions">' +
+          '<button type="button" class="add-ex-btn" data-action="open-add-exercise">+ Add exercise</button>' +
+          '<button type="button" class="add-ex-btn ai" data-action="open-builder-from-list">Enhance with AI</button>' +
+        '</div>' +
+      '</div>' +
       foot('<button class="secondary" data-action="finish">Finish workout</button>') +
     '</div>';
 
@@ -2865,7 +3315,7 @@ function renderSet() {
     : '<span>History ›</span>';
 
   const supersetBar = partner
-    ? '<div class="ss-bar"><div class="ss-left"><span class="ss-badge ' + ssClass + '">' + esc(move.superset) + '</span><span class="ss-label">Superset ' + move.supersetPos + ' of ' + move.supersetTotal + '</span></div>' +
+    ? '<div class="ss-bar"><div class="ss-left"><span class="ss-badge ' + ssClass + '">' + esc(move.superset) + '</span><span class="ss-label">' + move.supersetPos + ' of ' + move.supersetTotal + '</span></div>' +
       '<button type="button" class="ss-switch" data-action="partner">Switch to ' + esc(partner.name) + ' ›</button></div>'
     : '';
 
@@ -3029,8 +3479,8 @@ function renderAiSheet() {
     return;
   }
   const provNote = aiUi.provider === 'claude'
-    ? 'Works directly from your iPhone browser with no extra server needed.'
-    : 'Note: OpenAI sometimes blocks direct browser calls unless routed through a small cloud relay later. Claude works straight from your phone today.';
+    ? 'Works directly from your iPhone Safari browser with your Anthropic API key (console.anthropic.com).'
+    : 'Works directly from your iPhone Safari browser with your OpenAI API key (platform.openai.com).';
   const modelHint = aiUi.provider === 'openai'
     ? 'Active ChatGPT models: gpt-5-mini or gpt-5'
     : 'Active Claude models: claude-sonnet-5-5 or claude-haiku-5-5';
@@ -3040,7 +3490,7 @@ function renderAiSheet() {
       '<h3 class="sheet-title">AI Coach settings</h3>' +
     '</div>' +
     '<div class="sheet-body"><div class="sheet-scroll"><div class="sheet-form">' +
-      '<div class="data-card"><strong>Unlock live AI (optional)</strong><small>Barzel already works free offline. Paste your own API key to turn on live coaching conversations, AI meal plans, and automatic PDF body scan reading.</small></div>' +
+      '<div class="data-card"><strong>Unlock live AI (optional)</strong><small>Barzel already works free offline. Paste a Claude or ChatGPT API key to unlock the AI Workout Builder, live coaching conversations, AI meal plans, and automatic PDF body scan reading.</small></div>' +
       '<div><span class="minor">AI provider</span>' +
         '<div class="group-pills">' +
           '<button type="button" class="group-pill" data-action="ai-provider" data-provider="claude" aria-pressed="' + (aiUi.provider === 'claude') + '">Claude (Recommended)</button>' +
@@ -3359,6 +3809,14 @@ function logSet() {
   if (!move.orderLogged) move.orderLogged = session.nextOrder++;
   const uid = Date.now() + '-' + Math.random().toString(36).slice(2, 6);
   const isWarmup = Boolean(d.warmup);
+  if (!isWarmup && session.warmup && session.warmup.expanded) {
+    if (isWarmupRunning(session.warmup)) {
+      const totalWu = Math.round((Number(session.warmup.minutes) || 10) * 60);
+      session.warmup.elapsedSec = Math.min(totalWu, (Number(session.warmup.elapsedSec) || 0) + secondsSince(session.warmup.startedAt));
+      session.warmup.startedAt = null;
+    }
+    session.warmup.expanded = false;
+  }
   const set = { uid, weight: w, reps: r, level: d.level, warmup: isWarmup, order: move.orderLogged, ...timing };
   move.sets.push(set);
   session.events.push({ ...set, name: move.name, number: 1 });
@@ -4029,19 +4487,27 @@ function applyRoutinePack(parsed) {
     return null;
   }
   const cleaned = parsed.routines
-    .map(r => ({
-      name: String(r?.name || '').trim().slice(0, 40),
-      moves: Array.isArray(r?.moves) ? r.moves.map(m => ({
-        name: String(m?.name || '').trim(),
-        superset: ['A', 'B', 'C', 'D', 'None'].includes(m?.superset) ? m.superset : 'None',
-        maxWeight: m?.maxWeight !== null && m?.maxWeight !== undefined && Number.isFinite(Number(m.maxWeight)) && Number(m.maxWeight) > 0 ? Number(m.maxWeight) : null,
-        targetPct: Number.isFinite(Number(m?.targetPct)) ? Math.min(120, Math.max(1, Number(m.targetPct))) : 75,
-        goalReps: Number.isInteger(Number(m?.goalReps)) && Number(m.goalReps) >= 1 ? Number(m.goalReps) : 8,
-        perHand: Boolean(m?.perHand),
-        note: typeof m?.note === 'string' ? m.note.trim().slice(0, 120) : '',
-        prior: []
-      })).filter(m => m.name) : []
-    }))
+    .map(r => {
+      const name = String(r?.name || '').trim().slice(0, 40);
+      const rawWu = r?.warmup;
+      const warmup = rawWu && Number.isFinite(Number(rawWu.minutes)) && Number(rawWu.minutes) > 0 && Array.isArray(rawWu.items) && rawWu.items.length
+        ? { minutes: Math.round(Number(rawWu.minutes)), items: rawWu.items.map(it => String(it || '').trim().slice(0, 120)).filter(Boolean).slice(0, 6) }
+        : defaultWarmupFor(name, false);
+      return {
+        name,
+        warmup,
+        moves: Array.isArray(r?.moves) ? r.moves.map(m => ({
+          name: String(m?.name || '').trim(),
+          superset: ['A', 'B', 'C', 'D', 'None'].includes(m?.superset) ? m.superset : 'None',
+          maxWeight: m?.maxWeight !== null && m?.maxWeight !== undefined && Number.isFinite(Number(m.maxWeight)) && Number(m.maxWeight) > 0 ? Number(m.maxWeight) : null,
+          targetPct: Number.isFinite(Number(m?.targetPct)) ? Math.min(120, Math.max(1, Number(m.targetPct))) : 75,
+          goalReps: Number.isInteger(Number(m?.goalReps)) && Number(m.goalReps) >= 1 ? Number(m.goalReps) : 8,
+          perHand: Boolean(m?.perHand),
+          note: typeof m?.note === 'string' ? m.note.trim().slice(0, 120) : '',
+          prior: []
+        })).filter(m => m.name) : []
+      };
+    })
     .filter(r => r.name && r.moves.length > 0);
   if (!cleaned.length) return null;
 
@@ -4079,11 +4545,11 @@ function offlineCoachReply(question) {
     const routine = routines[sug.index];
     const currentSet = new Set(routine.moves.map(m => m.name.toLowerCase()));
     const bySplit = {
-      chest: ['Barbell incline bench press', 'Pec deck fly', 'Dumbbell bench press', 'Push-ups'],
-      back: ['Pull-ups', 'Chest-supported row', 'Single-arm dumbbell row', 'Straight-arm pulldown'],
-      shoulders: ['Arnold press', 'Cable lateral raise', 'Upright row', 'Barbell shrug'],
-      legs: ['Deadlift', 'Bulgarian split squat', 'Leg extension', 'Seated leg curl'],
-      arms: ['Preacher curl', 'Skull crushers', 'Incline dumbbell curl', 'Close-grip bench press']
+      chest: ['Barbell incline bench press', 'Chest press machine', 'Push-ups', 'Dumbbell bench press'],
+      back: ['Chin-ups', 'T-bar row', 'Chest-supported row', 'Straight-arm pulldown'],
+      shoulders: ['Upright row', 'Dumbbell shrug', 'Face pull', 'Arnold press', 'Cable lateral raise', 'Barbell shrug'],
+      legs: ['Deadlift', 'Front squat', 'Walking lunges', 'Hip thrust', 'Lying leg curl', 'Seated calf raise'],
+      arms: ['Preacher curl', 'Skull crushers', 'Cable curl', 'Single-arm cable pushdown', 'Dumbbell curl']
     };
     const pool = bySplit[sug.name.toLowerCase()] || library;
     const picks = pool.filter(name => !currentSet.has(name.toLowerCase())).slice(0, 2);
@@ -4213,17 +4679,19 @@ async function testAiConnection() {
       aiUi.testOk = true;
       aiUi.testStatus = 'Connected! Claude responded with model ' + model + '. Tap Save & unlock AI below.';
     } else {
+      const oaiTestBody = {
+        model,
+        max_completion_tokens: 128,
+        messages: [{ role: 'user', content: 'Reply with OK.' }]
+      };
+      if (/^(gpt-5|o1|o3|o4)/i.test(model)) oaiTestBody.reasoning_effort = 'minimal';
       const resp = await fetch('https://api.openai.com/v1/chat/completions', {
         method: 'POST',
         headers: {
           'content-type': 'application/json',
           'authorization': 'Bearer ' + key
         },
-        body: JSON.stringify({
-          model,
-          max_completion_tokens: 16,
-          messages: [{ role: 'user', content: 'Reply with OK.' }]
-        })
+        body: JSON.stringify(oaiTestBody)
       });
       const data = await resp.json().catch(() => ({}));
       if (!resp.ok) {
@@ -4238,7 +4706,7 @@ async function testAiConnection() {
   } catch (err) {
     aiUi.testOk = false;
     if (err instanceof TypeError && prov === 'openai') {
-      aiUi.testStatus = 'Browser blocked a direct OpenAI call (OpenAI restricts direct browser calls without a relay). Switch to Claude above to run directly from your iPhone.';
+      aiUi.testStatus = 'Could not reach OpenAI right now. Check your internet connection or try again.';
     } else {
       aiUi.testStatus = err?.message || 'Could not reach AI provider.';
     }
@@ -4248,13 +4716,14 @@ async function testAiConnection() {
   }
 }
 
-async function callLiveAi(contentParts) {
+async function callLiveAi(contentParts, opts = {}) {
   if (!navigator.onLine) {
     throw new Error('You appear to be offline right now. Reconnect to use Live AI, or ask a question offline.');
   }
   const key = aiConfig.apiKey.trim();
   const model = aiConfig.model.trim() || defaultModelFor(aiConfig.provider);
   const sys = buildAiContextPrompt();
+  const maxTokens = Number.isFinite(Number(opts.maxTokens)) ? Number(opts.maxTokens) : 900;
 
   try {
     if (aiConfig.provider === 'claude') {
@@ -4268,7 +4737,7 @@ async function callLiveAi(contentParts) {
         },
         body: JSON.stringify({
           model,
-          max_tokens: 700,
+          max_tokens: maxTokens,
           system: sys,
           messages: [{ role: 'user', content: contentParts }]
         })
@@ -4293,20 +4762,23 @@ async function callLiveAi(contentParts) {
       return { type: 'text', text: part.text };
     });
 
+    const oaiBody = {
+      model,
+      max_completion_tokens: Math.max(1200, maxTokens),
+      messages: [
+        { role: 'system', content: sys },
+        { role: 'user', content: openAiParts }
+      ]
+    };
+    if (/^(gpt-5|o1|o3|o4)/i.test(model)) oaiBody.reasoning_effort = 'low';
+
     const resp = await fetch('https://api.openai.com/v1/chat/completions', {
       method: 'POST',
       headers: {
         'content-type': 'application/json',
         'authorization': 'Bearer ' + key
       },
-      body: JSON.stringify({
-        model,
-        max_completion_tokens: 700,
-        messages: [
-          { role: 'system', content: sys },
-          { role: 'user', content: openAiParts }
-        ]
-      })
+      body: JSON.stringify(oaiBody)
     });
     const data = await resp.json().catch(() => ({}));
     if (!resp.ok) {
@@ -4317,10 +4789,339 @@ async function callLiveAi(contentParts) {
     return data?.choices?.[0]?.message?.content?.trim() || 'No response received.';
   } catch (err) {
     if (err instanceof TypeError && aiConfig.provider === 'openai') {
-      throw new Error('Your browser blocked a direct OpenAI request (OpenAI restricts direct browser calls until routed through a small cloud relay later). Switch to Claude in AI settings to run straight from your phone today.');
+      throw new Error('Could not reach OpenAI right now. Check your internet connection or try again.');
     }
     throw err;
   }
+}
+
+function parseAiJson(raw) {
+  const cleaned = String(raw || '').replace(/```json|```/gi, '').trim();
+  try {
+    return JSON.parse(cleaned);
+  } catch {
+    const first = cleaned.indexOf('{');
+    const last = cleaned.lastIndexOf('}');
+    if (first !== -1 && last > first) {
+      return JSON.parse(cleaned.slice(first, last + 1));
+    }
+    throw new Error('Unexpected workout format from AI.');
+  }
+}
+
+function savedMaxForName(name) {
+  const target = String(name || '').trim().toLowerCase();
+  for (const r of routines) {
+    const m = (r.moves || []).find(x => x.name.toLowerCase() === target);
+    if (m && m.maxWeight !== null && m.maxWeight !== undefined && Number.isFinite(Number(m.maxWeight)) && Number(m.maxWeight) > 0) {
+      return { maxWeight: Number(m.maxWeight), targetPct: m.targetPct || 75, goalReps: m.goalReps || 8, note: m.note || '' };
+    }
+  }
+  return null;
+}
+
+function cleanWorkoutPairs(moves) {
+  const counts = {};
+  moves.forEach(m => {
+    if (m.superset && m.superset !== 'None') counts[m.superset] = (counts[m.superset] || 0) + 1;
+  });
+  return moves.map(m => ({
+    ...m,
+    superset: (m.superset && m.superset !== 'None' && counts[m.superset] >= 2) ? m.superset : 'None'
+  }));
+}
+
+function buildOfflineWorkoutPlan(dayIdx, minutes = 75, warmupMin = 10, style = 'balanced', focusNote = '') {
+  const day = routines[dayIdx] || routines[0];
+  const dayName = day ? day.name : 'Workout';
+  const lowName = dayName.toLowerCase();
+  const focus = String(focusNote || '').trim().toLowerCase();
+  const count = minutes <= 45 ? 5 : (minutes <= 65 ? 6 : (minutes <= 75 ? 7 : 8));
+
+  const pools = {
+    chest: ['Bench press', 'Incline dumbbell press', 'Cable chest fly', 'Dumbbell bench press', 'Pec deck fly', 'Dips', 'Barbell incline bench press', 'Chest press machine', 'Push-ups', 'Close-grip bench press'],
+    back: ['Pull-ups', 'Pendlay row', 'Lat pulldown', 'Seated cable row', 'Single-arm dumbbell row', 'Face pull', 'Chest-supported row', 'T-bar row', 'Straight-arm pulldown', 'Chin-ups'],
+    shoulders: ['Overhead press', 'Dumbbell shoulder press', 'Lateral raise', 'Arnold press', 'Rear delt fly', 'Cable lateral raise', 'Barbell shrug', 'Face pull', 'Upright row', 'Dumbbell shrug'],
+    legs: ['Back squat', 'Romanian deadlift', 'Leg press', 'Bulgarian split squat', 'Leg extension', 'Seated leg curl', 'Standing calf raise', 'Deadlift', 'Front squat', 'Walking lunges', 'Hip thrust', 'Lying leg curl', 'Seated calf raise'],
+    arms: ['EZ bar curl', 'Close-grip bench press', 'Incline dumbbell curl', 'Overhead triceps extension', 'Dumbbell hammer curl', 'Rope pushdown', 'Preacher curl', 'Skull crushers', 'Cable curl', 'Single-arm cable pushdown', 'Dumbbell curl'],
+    core: ['Hanging leg raise', 'Cable crunch', 'Plank', 'Back squat', 'Romanian deadlift', 'Push-ups', 'Pull-ups', 'Walking lunges']
+  };
+
+  let basePool = [];
+  if (/chest|push/.test(lowName)) basePool = pools.chest;
+  else if (/back|pull/.test(lowName)) basePool = pools.back;
+  else if (/shoulder|delt/.test(lowName)) basePool = pools.shoulders;
+  else if (/leg|lower|squat|deadlift/.test(lowName)) basePool = pools.legs;
+  else if (/arm|bi|tri/.test(lowName)) basePool = pools.arms;
+  else if (/core|ab/.test(lowName)) basePool = pools.core;
+  else basePool = ['Bench press', 'Lat pulldown', 'Overhead press', 'Back squat', 'Romanian deadlift', 'Lateral raise', 'EZ bar curl', 'Rope pushdown', 'Plank'];
+
+  let candidates = [...basePool];
+  (day?.moves || []).forEach(m => {
+    if (!candidates.some(n => n.toLowerCase() === m.name.toLowerCase())) {
+      candidates.push(m.name);
+    }
+  });
+
+  if (/no\s*barbell|dumbbell\s*only|db\s*only/.test(focus)) {
+    const filtered = candidates.filter(n => !/barbell|bench press|pendlay|back squat|front squat|ez bar|deadlift|upright row|skull crushers|overhead press/i.test(n));
+    if (filtered.length >= 4) candidates = filtered;
+  }
+
+  const scoreMove = name => {
+    const n = name.toLowerCase();
+    let score = 0;
+    if (/dumbbell|db|arnold|hammer|lateral raise|rear delt fly|bulgarian|walking/.test(n) && /dumbbell|\bdb\b/.test(focus)) score += 30;
+    if (/cable|pulldown|pushdown|face pull|pec deck|extension|curl machine/.test(n) && /cable/.test(focus)) score += 25;
+    if (/lateral raise|side delt/.test(n) && /side delt|lateral/.test(focus)) score += 35;
+    if (/rear delt|face pull/.test(n) && /rear delt/.test(focus)) score += 35;
+    if (/shrug|upright/.test(n) && /trap|shrug/.test(focus)) score += 35;
+    if (/incline/.test(n) && /upper chest/.test(focus)) score += 35;
+    if (/hip thrust|romanian|bulgarian|walking/.test(n) && /glute|hamstring/.test(focus)) score += 30;
+    if (/leg extension|squat|leg press|lunge/.test(n) && /quad/.test(focus)) score += 30;
+    if (/pull-up|chin-up|pulldown/.test(n) && /lat|width/.test(focus)) score += 25;
+    if (/row/.test(n) && /row|thickness|mid/.test(focus)) score += 25;
+    if (style === 'joint' && /barbell|back squat|deadlift|pendlay|overhead press/.test(n)) score -= 20;
+    if (style === 'joint' && /cable|machine|chest-supported|leg press|dumbbell/.test(n)) score += 15;
+    if (style === 'strength' && /bench press|squat|deadlift|overhead press|pendlay|pull-up/.test(n)) score += 25;
+    return score;
+  };
+
+  candidates.sort((a, b) => scoreMove(b) - scoreMove(a));
+  let picked = candidates.slice(0, count);
+  if (/core|ab/.test(focus) && !picked.some(n => /crunch|plank|leg raise/i.test(n))) {
+    picked = [...picked.slice(0, Math.max(1, count - 1)), 'Hanging leg raise'];
+  }
+
+  const moves = picked.map((name, idx) => {
+    const saved = savedMaxForName(name);
+    let superset = 'None';
+    if (style === 'supersets') {
+      const letters = ['A', 'A', 'B', 'B', 'C', 'C', 'D', 'D'];
+      superset = letters[idx] || 'None';
+    } else if (style === 'strength') {
+      const letters = ['None', 'None', 'A', 'A', 'B', 'B', 'C', 'C'];
+      superset = letters[idx] || 'None';
+    } else {
+      const letters = picked.length >= 7
+        ? ['None', 'A', 'A', 'B', 'B', 'C', 'C', 'None']
+        : ['None', 'A', 'A', 'B', 'B', 'None'];
+      superset = letters[idx] || 'None';
+    }
+    const isCompound = idx < 2;
+    const defaultPct = style === 'strength' ? (isCompound ? 80 : 75) : (style === 'joint' ? 70 : (isCompound ? 75 : 70));
+    const defaultReps = style === 'strength' ? (isCompound ? 6 : 8) : (style === 'joint' ? 12 : (isCompound ? 8 : 12));
+    return {
+      name,
+      superset,
+      maxWeight: saved ? saved.maxWeight : null,
+      targetPct: saved ? saved.targetPct : defaultPct,
+      goalReps: saved && style === 'balanced' ? saved.goalReps : defaultReps,
+      perHand: /dumbbell|raise|fly|arnold|bulgarian/i.test(name),
+      note: saved ? saved.note : ''
+    };
+  });
+
+  const wu = warmupMin > 0 ? defaultWarmupFor(dayName, warmupMin <= 5) : { minutes: 0, items: [] };
+  const styleText = {
+    balanced: 'Balanced compound openers and supersets',
+    strength: 'Heavy compound openers first',
+    supersets: 'Paired back-to-back supersets for density',
+    joint: 'Joint-friendly cables, machines & dumbbells'
+  }[style] || 'Balanced strength & hypertrophy';
+
+  return {
+    source: 'offline',
+    dayIdx,
+    dayName,
+    targetMinutes: minutes,
+    warmupMinutes: warmupMin > 0 ? warmupMin : 0,
+    warmupItems: wu.items,
+    summary: styleText + ' for ' + dayName + ' (' + moves.length + ' lifts' + (warmupMin > 0 ? ' + ' + warmupMin + '-min warm-up' : '') + ').',
+    moves: cleanWorkoutPairs(moves)
+  };
+}
+
+async function generateWorkoutPlan() {
+  if (builderUi.busy) return;
+  const day = routines[builderUi.dayIdx] || routines[0];
+  const dayName = day ? day.name : 'Workout';
+  const targetCount = builderUi.minutes <= 45 ? 5 : (builderUi.minutes <= 65 ? 6 : (builderUi.minutes <= 75 ? 7 : 8));
+  builderUi.error = '';
+  builderUi.status = '';
+
+  if (!hasLiveAi()) {
+    builderUi.plan = buildOfflineWorkoutPlan(builderUi.dayIdx, builderUi.minutes, builderUi.warmupMin, builderUi.style, builderUi.focusNote);
+    renderBuilderSheet();
+    announce('Built ' + dayName + ' workout preview.');
+    return;
+  }
+
+  builderUi.busy = true;
+  renderBuilderSheet();
+  try {
+    const knownMoves = library.slice(0, 56).join(', ');
+    const styleDesc = {
+      balanced: 'Heavy compound lifts early, paired hypertrophy accessories later',
+      strength: 'Heavy lower-rep compounds first (5-6 reps at 80%), focused accessories after',
+      supersets: 'Paired antagonist/synergist supersets (A/A, B/B, C/C) to maximize work in the time',
+      joint: 'Joint-friendly dumbbells, cables, and machines with controlled 10-15 rep ranges'
+    }[builderUi.style] || 'Balanced strength and hypertrophy';
+
+    const prompt = 'Build a ' + dayName + ' lifting session totaling about ' + builderUi.minutes + ' minutes including a ' + builderUi.warmupMin + '-minute warm-up.\n' +
+      'Choose exactly ' + targetCount + ' distinct exercises for 3 working sets each.\n' +
+      'Style: ' + styleDesc + '.\n' +
+      'Lifter focus / notes: ' + (builderUi.focusNote.trim() || 'Full balanced session') + '.\n' +
+      'Prefer exact exercise names from this library when fitting so form diagrams work: ' + knownMoves + '.\n' +
+      'Respond with plain JSON ONLY (zero markdown, zero em/en dashes) matching:\n' +
+      '{"summary":"one concise sentence","warmup":["step 1","step 2","step 3"],"moves":[{"name":"Overhead press","superset":"None","goalReps":8,"targetPct":75,"perHand":false,"note":"short cue"}]}\n' +
+      'Rules: superset must be "None" or paired "A","B","C","D" (only pair in twos). If warmup length is 0, return "warmup": [].';
+
+    const raw = await callLiveAi([{ type: 'text', text: prompt }], { maxTokens: 2200 });
+    const parsed = parseAiJson(raw);
+    if (!parsed || !Array.isArray(parsed.moves) || parsed.moves.length < 3) {
+      throw new Error('AI returned too few exercises.');
+    }
+
+    const cleanTxt = (s, maxLen = 120) => String(s || '').replace(/[\u2013\u2014]/g, ', ').trim().slice(0, maxLen);
+    const seen = new Set();
+    const moves = [];
+    for (const rawMove of parsed.moves) {
+      const name = cleanTxt(rawMove?.name, 60);
+      if (!name || seen.has(name.toLowerCase())) continue;
+      seen.add(name.toLowerCase());
+      const saved = savedMaxForName(name);
+      const ss = ['None', 'A', 'B', 'C', 'D'].includes(rawMove?.superset) ? rawMove.superset : 'None';
+      const pctNum = Math.round(Number(rawMove?.targetPct));
+      const repsNum = Math.round(Number(rawMove?.goalReps));
+      moves.push({
+        name,
+        superset: ss,
+        maxWeight: saved ? saved.maxWeight : null,
+        targetPct: Number.isFinite(pctNum) ? Math.min(105, Math.max(40, pctNum)) : (saved ? saved.targetPct : 75),
+        goalReps: Number.isFinite(repsNum) ? Math.min(30, Math.max(3, repsNum)) : (saved ? saved.goalReps : 8),
+        perHand: typeof rawMove?.perHand === 'boolean' ? rawMove.perHand : /dumbbell|raise|fly|arnold/i.test(name),
+        note: cleanTxt(rawMove?.note, 100) || (saved ? saved.note : '')
+      });
+      if (moves.length >= 9) break;
+    }
+    if (!moves.length) throw new Error('No valid exercises returned.');
+
+    const wuFallback = builderUi.warmupMin > 0 ? defaultWarmupFor(dayName, builderUi.warmupMin <= 5).items : [];
+    const wuItems = builderUi.warmupMin > 0 && Array.isArray(parsed.warmup) && parsed.warmup.length
+      ? parsed.warmup.map(x => cleanTxt(x, 120)).filter(Boolean).slice(0, 5)
+      : wuFallback;
+
+    builderUi.plan = {
+      source: 'ai',
+      dayIdx: builderUi.dayIdx,
+      dayName,
+      targetMinutes: builderUi.minutes,
+      warmupMinutes: builderUi.warmupMin,
+      warmupItems: wuItems,
+      summary: cleanTxt(parsed.summary, 180) || ('AI built ' + moves.length + '-lift ' + dayName + ' workout (~' + builderUi.minutes + ' min).'),
+      moves: cleanWorkoutPairs(moves)
+    };
+  } catch (err) {
+    builderUi.error = (err?.message || 'Live AI unavailable.') + ' Built an offline workout instead.';
+    builderUi.plan = buildOfflineWorkoutPlan(builderUi.dayIdx, builderUi.minutes, builderUi.warmupMin, builderUi.style, builderUi.focusNote);
+  } finally {
+    builderUi.busy = false;
+    renderBuilderSheet();
+  }
+}
+
+function applyBuilderPlan(mode) {
+  const plan = builderUi.plan;
+  if (!plan || !Array.isArray(plan.moves) || !plan.moves.length) return;
+  const specs = plan.moves.map(m => ({
+    name: m.name,
+    superset: m.superset || 'None',
+    maxWeight: m.maxWeight ?? null,
+    targetPct: m.targetPct ?? 75,
+    goalReps: m.goalReps ?? 8,
+    perHand: Boolean(m.perHand),
+    note: m.note || '',
+    prior: []
+  }));
+  specs.forEach(s => {
+    if (!library.some(x => x.toLowerCase() === s.name.toLowerCase())) {
+      library.push(s.name);
+    }
+  });
+  const wuObj = {
+    minutes: plan.warmupMinutes > 0 ? plan.warmupMinutes : 0,
+    items: (plan.warmupMinutes > 0 && plan.warmupItems.length) ? plan.warmupItems.slice() : []
+  };
+
+  if (mode === 'routine') {
+    const idx = routines[plan.dayIdx] ? plan.dayIdx : 0;
+    routines[idx].moves = specs;
+    routines[idx].warmup = wuObj;
+    if (session && session.routine === idx && session.events.length === 0 && !session.finished) {
+      newSession();
+    }
+    builderUi.status = 'Saved as default ' + routines[idx].name + ' split (' + specs.length + ' lifts).';
+    persistState();
+    render();
+    announce(builderUi.status);
+    return;
+  }
+
+  // Load into today's workout
+  const targetIdx = routines[plan.dayIdx] ? plan.dayIdx : 0;
+  const activeMidSession = session && !session.finished && session.events.length > 0;
+  if (!activeMidSession || session.routine !== targetIdx) {
+    if (activeMidSession && session.routine !== targetIdx) {
+      builderUi.error = 'Finish your current ' + (routines[session.routine]?.name || '') + ' workout first before loading a different day.';
+      renderBuilderSheet();
+      return;
+    }
+    pick.routine = targetIdx;
+    pick.short = plan.targetMinutes <= 35;
+    routines[targetIdx].warmup = wuObj;
+    session = {
+      routine: targetIdx,
+      short: pick.short,
+      index: 0,
+      started: true,
+      finished: false,
+      nextOrder: 1,
+      lastLoggedAt: null,
+      restEndedAt: null,
+      restChimed: false,
+      events: [],
+      moves: specs.map(buildMoveFromSpec),
+      warmup: {
+        minutes: wuObj.minutes,
+        items: wuObj.items.map(text => ({ text, done: false })),
+        expanded: wuObj.minutes > 0 && wuObj.items.length > 0,
+        elapsedSec: 0,
+        startedAt: null,
+        doneChimed: false
+      },
+      verseIndex: pickNextVerseIndex(),
+      verseExpanded: false,
+      error: ''
+    };
+    recomputeSupersets(session.moves);
+  } else {
+    // Mid-workout on same day: keep logged moves/sets, replace/fill unlogged moves cleanly
+    const kept = session.moves.filter(m => m.sets.length > 0);
+    const keptNames = new Set(kept.map(m => m.name.toLowerCase()));
+    const fresh = specs.filter(s => !keptNames.has(s.name.toLowerCase())).map(buildMoveFromSpec);
+    session.moves = kept.concat(fresh);
+    session.index = Math.min(session.index, session.moves.length - 1);
+    recomputeSupersets(session.moves);
+  }
+
+  builderUi.open = false;
+  builderUi.error = '';
+  builderUi.status = '';
+  persistState();
+  render();
+  showPage(1);
+  announce('Loaded ' + specs.length + '-lift ' + plan.dayName + ' workout.');
 }
 
 async function sendCoachMessage(rawText) {
@@ -4522,6 +5323,11 @@ panels.addEventListener('input', e => {
     routineUi.error = '';
     const err = document.getElementById('routine-error');
     if (err) err.textContent = '';
+  } else if (t.id === 'builder-focus-input') {
+    builderUi.focusNote = t.value;
+    builderUi.error = '';
+    const err = document.getElementById('builder-error');
+    if (err) err.textContent = '';
   } else if (t.id === 'diet-note') {
     nutritionPrefs.dietaryNote = t.value;
     persistState();
@@ -4659,8 +5465,160 @@ panels.addEventListener('click', e => {
       persistState();
       renderList();
       break;
+    case 'upgrade-starter-split':
+      upgradeStarterSplit();
+      break;
+    case 'dismiss-split-upgrade':
+      prefs.dismissedSplitUpgrade = true;
+      persistState();
+      render();
+      break;
+    case 'toggle-warmup-card':
+      if (session && session.warmup) {
+        session.warmup.expanded = !session.warmup.expanded;
+        persistState();
+        renderList();
+      }
+      break;
+    case 'toggle-warmup-timer':
+      if (session && session.warmup && session.warmup.minutes > 0) {
+        const wu = session.warmup;
+        const total = Math.round(Number(wu.minutes) * 60);
+        if (isWarmupRunning(wu)) {
+          wu.elapsedSec = Math.min(total, (Number(wu.elapsedSec) || 0) + secondsSince(wu.startedAt));
+          wu.startedAt = null;
+        } else {
+          if (warmupRemainingSec(wu) <= 0) {
+            wu.elapsedSec = 0;
+            wu.doneChimed = false;
+          }
+          if (prefs.restChime) ensureAudioCtx();
+          wu.startedAt = Date.now();
+        }
+        persistState();
+        renderList();
+      }
+      break;
+    case 'reset-warmup-timer':
+      if (session && session.warmup) {
+        session.warmup.elapsedSec = 0;
+        session.warmup.startedAt = null;
+        session.warmup.doneChimed = false;
+        persistState();
+        renderList();
+      }
+      break;
+    case 'toggle-warmup-step':
+      if (session && session.warmup && session.warmup.items && session.warmup.items[id]) {
+        const wu = session.warmup;
+        wu.items[id].done = !wu.items[id].done;
+        if (wu.items.every(it => it.done)) {
+          if (isWarmupRunning(wu)) {
+            const total = Math.round((Number(wu.minutes) || 10) * 60);
+            wu.elapsedSec = Math.min(total, (Number(wu.elapsedSec) || 0) + secondsSince(wu.startedAt));
+            wu.startedAt = null;
+          }
+          wu.expanded = false;
+          announce('Warm-up complete. Ready for your working sets.');
+        }
+        persistState();
+        renderList();
+      }
+      break;
+    case 'open-builder-sheet':
+    case 'open-builder-from-list': {
+      const fromList = b.dataset.action === 'open-builder-from-list';
+      const targetDay = fromList ? session.routine : pick.routine;
+      routineUi.open = false;
+      builderUi = {
+        open: true,
+        returnPage: fromList ? 1 : 0,
+        dayIdx: routines[targetDay] ? targetDay : 0,
+        minutes: 75,
+        warmupMin: 10,
+        style: 'balanced',
+        focusNote: '',
+        busy: false,
+        error: '',
+        status: '',
+        plan: null
+      };
+      renderStart();
+      if (fromList) showPage(0);
+      break;
+    }
+    case 'close-builder-sheet':
+      builderUi.open = false;
+      renderStart();
+      if (builderUi.returnPage === 1) showPage(1);
+      break;
+    case 'open-ai-from-builder':
+      builderUi.open = false;
+      renderBuilderSheet();
+      aiUi = {
+        open: true,
+        provider: aiConfig.provider,
+        apiKey: aiConfig.apiKey,
+        model: aiConfig.model || defaultModelFor(aiConfig.provider),
+        testing: false,
+        testStatus: '',
+        testOk: null,
+        error: ''
+      };
+      renderCoach();
+      showPage(6);
+      break;
+    case 'builder-day':
+      if (routines[id]) {
+        builderUi.dayIdx = id;
+        builderUi.plan = null;
+        builderUi.error = '';
+        builderUi.status = '';
+        renderBuilderSheet();
+      }
+      break;
+    case 'builder-minutes': {
+      const m = Number(b.dataset.min);
+      if ([45, 65, 75, 85].includes(m)) {
+        builderUi.minutes = m;
+        builderUi.plan = null;
+        builderUi.error = '';
+        builderUi.status = '';
+        renderBuilderSheet();
+      }
+      break;
+    }
+    case 'builder-warmup': {
+      const w = Number(b.dataset.wu);
+      if ([10, 5, 0].includes(w)) {
+        builderUi.warmupMin = w;
+        builderUi.plan = null;
+        builderUi.error = '';
+        builderUi.status = '';
+        renderBuilderSheet();
+      }
+      break;
+    }
+    case 'builder-style':
+      builderUi.style = b.dataset.style || 'balanced';
+      builderUi.plan = null;
+      builderUi.error = '';
+      builderUi.status = '';
+      renderBuilderSheet();
+      break;
+    case 'generate-workout-plan':
+      generateWorkoutPlan();
+      break;
+    case 'apply-builder-today':
+      applyBuilderPlan('today');
+      break;
+    case 'apply-builder-routine':
+      applyBuilderPlan('routine');
+      break;
     case 'workouts':
     case 'picker':
+      builderUi.open = false;
+      renderBuilderSheet();
       showPage(0);
       break;
     case 'resume':
@@ -5099,6 +6057,7 @@ panels.addEventListener('click', e => {
       break;
     }
     case 'open-routine-sheet': {
+      builderUi.open = false;
       const idx = routines[pick.routine] ? pick.routine : 0;
       routineUi = {
         open: true,
@@ -5110,11 +6069,13 @@ panels.addEventListener('click', e => {
         status: '',
         error: ''
       };
+      renderBuilderSheet();
       renderRoutineSheet();
       break;
     }
     case 'open-routine-from-data': {
       dataUi.open = false;
+      builderUi.open = false;
       renderDataSheet();
       const idx = routines[pick.routine] ? pick.routine : 0;
       routineUi = {
@@ -5235,6 +6196,7 @@ panels.addEventListener('click', e => {
       const starterName = library[0] || 'Bench press';
       routines.push({
         name,
+        warmup: defaultWarmupFor(name, false),
         moves: [{
           name: starterName,
           superset: 'None',
@@ -5592,7 +6554,8 @@ panels.addEventListener('change', e => {
             prefs = {
               restChime: Boolean(parsed.prefs.restChime),
               restGoalSec: [60, 90, 120, 180].includes(rg) ? rg : 90,
-              barWeight: [45, 35, 25].includes(bw) ? bw : 45
+              barWeight: [45, 35, 25].includes(bw) ? bw : 45,
+              dismissedSplitUpgrade: Boolean(parsed.prefs.dismissedSplitUpgrade)
             };
           }
           if (Array.isArray(parsed.bodyScans)) bodyScans = parsed.bodyScans;
