@@ -1,0 +1,13 @@
+# Allowlist: track only clean public Barzel web app files
+*
+!.gitignore
+!.nojekyll
+!README.md
+!index.html
+!manifest.json
+!sw.js
+!icons/
+!icons/apple-touch-icon.png
+!icons/icon-192.png
+!icons/icon-512.png
+!icons/icon.svg
